@@ -8,11 +8,13 @@ My 3D interactive personal portfolio — boot-up loader, starfield, rotating wir
 
 - **Home** — 3D hero with mouse-parallax starfield and a wireframe torus knot
 - **About** — who I am and why I build
-- **Projects** — 3D carousel of my eight live apps, each with demo and source links
+- **Projects** — 3D carousel of my 19 live projects, each with demo and source links
 - **Skills** — HTML, CSS, JavaScript, Flutter, C, Git
 - **Contact** — email, LinkedIn, GitHub
 
 ## Run locally
+
+Project previews are served from `img/` in this repo, so the page has no third-party image dependencies.
 
 Open `index.html` in any modern browser, or serve the folder:
 
