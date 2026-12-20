@@ -8,7 +8,7 @@ My 3D interactive personal portfolio — boot-up loader, starfield, rotating wir
 
 - **Home** — 3D hero with mouse-parallax starfield and a wireframe torus knot
 - **About** — who I am and why I build
-- **Projects** — 3D carousel of my 19 live projects, each with demo and source links
+- **Projects** — 3D carousel of my 18 live projects, each with demo and source links
 - **Skills** — HTML, CSS, JavaScript, Flutter, C, Git
 - **Contact** — email, LinkedIn, GitHub
 
